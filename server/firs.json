@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "FIR-1000",
+    "crime_type": "Cybercrime",
+    "latitude": 40.719092951678135,
+    "longitude": -73.9827768989435,
+    "date_time": "2026-04-05T07:02:07.409Z"
+  },
+  {
+    "id": "FIR-1001",
+    "crime_type": "Burglary",
+    "latitude": 40.693322550322875,
+    "longitude": -74.03723667776666,
+    "date_time": "2026-03-12T13:58:07.417Z"
+  },
+  {
+    "id": "FIR-1002",
+    "crime_type": "Theft",
+    "latitude": 40.73476723077406,
+    "longitude": -73.99053985664028,
+    "date_time": "2026-03-29T12:37:07.417Z"
+  },
+  {
+    "id": "FIR-1003",
+    "crime_type": "Assault",
+    "latitude": 40.731078625619524,
+    "longitude": -74.0353890156265,
+    "date_time": "2026-03-09T08:25:07.417Z"
+  },
+  {
+    "id": "FIR-1004",
+    "crime_type": "Theft",
+    "latitude": 40.74099156810898,
+    "longitude": -73.98632651712737,
+    "date_time": "2026-03-25T06:29:07.417Z"
+  },
+  {
+    "id": "FIR-1005",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.75744090970787,
+    "longitude": -74.02918154168464,
+    "date_time": "2026-03-23T22:58:07.417Z"
+  },
+  {
+    "id": "FIR-1006",
+    "crime_type": "Robbery",
+    "latitude": 40.710109582383765,
+    "longitude": -74.00496166184074,
+    "date_time": "2026-03-24T12:24:07.417Z"
+  },
+  {
+    "id": "FIR-1007",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.72239861195732,
+    "longitude": -74.05507525459308,
+    "date_time": "2026-03-15T10:44:07.418Z"
+  },
+  {
+    "id": "FIR-1008",
+    "crime_type": "Cybercrime",
+    "latitude": 40.74225370349292,
+    "longitude": -73.98750488871602,
+    "date_time": "2026-04-02T01:56:07.418Z"
+  },
+  {
+    "id": "FIR-1009",
+    "crime_type": "Robbery",
+    "latitude": 40.68937730963261,
+    "longitude": -73.99004218734137,
+    "date_time": "2026-03-08T16:22:07.418Z"
+  },
+  {
+    "id": "FIR-1010",
+    "crime_type": "Assault",
+    "latitude": 40.701693000075444,
+    "longitude": -74.02542419662457,
+    "date_time": "2026-03-23T18:57:07.418Z"
+  },
+  {
+    "id": "FIR-1011",
+    "crime_type": "Assault",
+    "latitude": 40.73651454481469,
+    "longitude": -73.99589181514206,
+    "date_time": "2026-03-14T00:35:07.418Z"
+  },
+  {
+    "id": "FIR-1012",
+    "crime_type": "Cybercrime",
+    "latitude": 40.742529474800406,
+    "longitude": -74.04800417328573,
+    "date_time": "2026-03-21T18:29:07.418Z"
+  },
+  {
+    "id": "FIR-1013",
+    "crime_type": "Assault",
+    "latitude": 40.72760258438126,
+    "longitude": -73.98591628851456,
+    "date_time": "2026-03-22T06:45:07.418Z"
+  },
+  {
+    "id": "FIR-1014",
+    "crime_type": "Robbery",
+    "latitude": 40.74597087700056,
+    "longitude": -74.00853278903656,
+    "date_time": "2026-03-19T04:56:07.418Z"
+  },
+  {
+    "id": "FIR-1015",
+    "crime_type": "Burglary",
+    "latitude": 40.72425366174771,
+    "longitude": -73.99233527812927,
+    "date_time": "2026-03-26T20:42:07.418Z"
+  },
+  {
+    "id": "FIR-1016",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.66606742189284,
+    "longitude": -73.99479975753864,
+    "date_time": "2026-04-02T21:18:07.418Z"
+  },
+  {
+    "id": "FIR-1017",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.73750954097133,
+    "longitude": -74.02861502243823,
+    "date_time": "2026-03-09T10:35:07.418Z"
+  },
+  {
+    "id": "FIR-1018",
+    "crime_type": "Theft",
+    "latitude": 40.675945045218675,
+    "longitude": -73.98700914748486,
+    "date_time": "2026-03-10T10:00:07.418Z"
+  },
+  {
+    "id": "FIR-1019",
+    "crime_type": "Vandalism",
+    "latitude": 40.75747117944251,
+    "longitude": -73.98499256999092,
+    "date_time": "2026-03-29T11:42:07.418Z"
+  },
+  {
+    "id": "FIR-1020",
+    "crime_type": "Robbery",
+    "latitude": 40.72364385162336,
+    "longitude": -73.98947472553223,
+    "date_time": "2026-03-08T16:23:07.418Z"
+  },
+  {
+    "id": "FIR-1021",
+    "crime_type": "Cybercrime",
+    "latitude": 40.740279538564856,
+    "longitude": -73.95960233160586,
+    "date_time": "2026-04-02T11:57:07.418Z"
+  },
+  {
+    "id": "FIR-1022",
+    "crime_type": "Burglary",
+    "latitude": 40.73813939908821,
+    "longitude": -73.98985219746437,
+    "date_time": "2026-03-09T07:01:07.418Z"
+  },
+  {
+    "id": "FIR-1023",
+    "crime_type": "Robbery",
+    "latitude": 40.726065695804955,
+    "longitude": -74.01569644791273,
+    "date_time": "2026-03-22T11:07:07.418Z"
+  },
+  {
+    "id": "FIR-1024",
+    "crime_type": "Burglary",
+    "latitude": 40.74628244238737,
+    "longitude": -74.03905073560999,
+    "date_time": "2026-03-20T13:21:07.418Z"
+  },
+  {
+    "id": "FIR-1025",
+    "crime_type": "Burglary",
+    "latitude": 40.72579216756713,
+    "longitude": -73.98901077984237,
+    "date_time": "2026-03-29T19:06:07.418Z"
+  },
+  {
+    "id": "FIR-1026",
+    "crime_type": "Robbery",
+    "latitude": 40.70126670140691,
+    "longitude": -74.02385666714119,
+    "date_time": "2026-03-19T06:38:07.418Z"
+  },
+  {
+    "id": "FIR-1027",
+    "crime_type": "Vandalism",
+    "latitude": 40.72479663428477,
+    "longitude": -73.99430434996891,
+    "date_time": "2026-03-30T13:19:07.418Z"
+  },
+  {
+    "id": "FIR-1028",
+    "crime_type": "Assault",
+    "latitude": 40.66854069759862,
+    "longitude": -74.05031506047251,
+    "date_time": "2026-03-13T18:23:07.418Z"
+  },
+  {
+    "id": "FIR-1029",
+    "crime_type": "Vandalism",
+    "latitude": 40.72631445202685,
+    "longitude": -73.98870948556105,
+    "date_time": "2026-03-28T10:18:07.418Z"
+  },
+  {
+    "id": "FIR-1030",
+    "crime_type": "Assault",
+    "latitude": 40.69399433270405,
+    "longitude": -74.02234461912433,
+    "date_time": "2026-03-23T16:28:07.418Z"
+  },
+  {
+    "id": "FIR-1031",
+    "crime_type": "Burglary",
+    "latitude": 40.698987400649266,
+    "longitude": -74.04884717151857,
+    "date_time": "2026-03-12T23:50:07.418Z"
+  },
+  {
+    "id": "FIR-1032",
+    "crime_type": "Burglary",
+    "latitude": 40.72374415593179,
+    "longitude": -73.98283849997547,
+    "date_time": "2026-04-01T13:28:07.418Z"
+  },
+  {
+    "id": "FIR-1033",
+    "crime_type": "Vandalism",
+    "latitude": 40.71784063446004,
+    "longitude": -73.98962561040538,
+    "date_time": "2026-03-30T15:29:07.418Z"
+  },
+  {
+    "id": "FIR-1034",
+    "crime_type": "Burglary",
+    "latitude": 40.75650605830023,
+    "longitude": -74.05266102525962,
+    "date_time": "2026-04-01T17:42:07.418Z"
+  },
+  {
+    "id": "FIR-1035",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.7298851770889,
+    "longitude": -74.00739638578752,
+    "date_time": "2026-03-07T12:34:07.418Z"
+  },
+  {
+    "id": "FIR-1036",
+    "crime_type": "Burglary",
+    "latitude": 40.7297677813715,
+    "longitude": -73.99300456744899,
+    "date_time": "2026-03-18T03:22:07.418Z"
+  },
+  {
+    "id": "FIR-1037",
+    "crime_type": "Burglary",
+    "latitude": 40.75754723169524,
+    "longitude": -74.02248891173073,
+    "date_time": "2026-03-18T12:50:07.418Z"
+  },
+  {
+    "id": "FIR-1038",
+    "crime_type": "Assault",
+    "latitude": 40.71185831399165,
+    "longitude": -73.95670824789029,
+    "date_time": "2026-03-25T14:37:07.418Z"
+  },
+  {
+    "id": "FIR-1039",
+    "crime_type": "Burglary",
+    "latitude": 40.74638008676777,
+    "longitude": -74.03249281429537,
+    "date_time": "2026-03-15T19:43:07.418Z"
+  },
+  {
+    "id": "FIR-1040",
+    "crime_type": "Assault",
+    "latitude": 40.70301187676045,
+    "longitude": -74.03705157705545,
+    "date_time": "2026-03-30T10:24:07.418Z"
+  },
+  {
+    "id": "FIR-1041",
+    "crime_type": "Cybercrime",
+    "latitude": 40.73684720603427,
+    "longitude": -74.05590191101243,
+    "date_time": "2026-03-21T23:35:07.418Z"
+  },
+  {
+    "id": "FIR-1042",
+    "crime_type": "Cybercrime",
+    "latitude": 40.73708058528405,
+    "longitude": -74.0147048420015,
+    "date_time": "2026-04-03T00:42:07.418Z"
+  },
+  {
+    "id": "FIR-1043",
+    "crime_type": "Robbery",
+    "latitude": 40.74180721660612,
+    "longitude": -73.98318726972622,
+    "date_time": "2026-03-21T21:41:07.418Z"
+  },
+  {
+    "id": "FIR-1044",
+    "crime_type": "Burglary",
+    "latitude": 40.70251004413327,
+    "longitude": -74.00976547616845,
+    "date_time": "2026-04-01T14:24:07.418Z"
+  },
+  {
+    "id": "FIR-1045",
+    "crime_type": "Burglary",
+    "latitude": 40.727592602323725,
+    "longitude": -73.98619767900422,
+    "date_time": "2026-03-10T19:21:07.418Z"
+  },
+  {
+    "id": "FIR-1046",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.74103460288427,
+    "longitude": -73.98770467397839,
+    "date_time": "2026-03-30T15:31:07.418Z"
+  },
+  {
+    "id": "FIR-1047",
+    "crime_type": "Burglary",
+    "latitude": 40.736572726364095,
+    "longitude": -74.05269774631607,
+    "date_time": "2026-04-01T16:55:07.418Z"
+  },
+  {
+    "id": "FIR-1048",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.735667828789836,
+    "longitude": -73.98662139592442,
+    "date_time": "2026-03-23T13:10:07.418Z"
+  },
+  {
+    "id": "FIR-1049",
+    "crime_type": "Cybercrime",
+    "latitude": 40.7024463488801,
+    "longitude": -74.01892455059016,
+    "date_time": "2026-03-20T17:12:07.418Z"
+  },
+  {
+    "id": "FIR-1050",
+    "crime_type": "Cybercrime",
+    "latitude": 40.710018953642525,
+    "longitude": -74.05431038650721,
+    "date_time": "2026-03-22T11:42:07.418Z"
+  },
+  {
+    "id": "FIR-1051",
+    "crime_type": "Vandalism",
+    "latitude": 40.69258995855743,
+    "longitude": -74.0275701851068,
+    "date_time": "2026-03-12T08:32:07.418Z"
+  },
+  {
+    "id": "FIR-1052",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.73146707493948,
+    "longitude": -73.98503695289065,
+    "date_time": "2026-03-14T14:02:07.418Z"
+  },
+  {
+    "id": "FIR-1053",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.72722731232869,
+    "longitude": -73.98630056895317,
+    "date_time": "2026-03-14T13:02:07.418Z"
+  },
+  {
+    "id": "FIR-1054",
+    "crime_type": "Theft",
+    "latitude": 40.69985992840646,
+    "longitude": -74.02496592221121,
+    "date_time": "2026-03-10T23:30:07.418Z"
+  },
+  {
+    "id": "FIR-1055",
+    "crime_type": "Burglary",
+    "latitude": 40.675327746307374,
+    "longitude": -74.04244603768107,
+    "date_time": "2026-03-22T12:48:07.418Z"
+  },
+  {
+    "id": "FIR-1056",
+    "crime_type": "Vandalism",
+    "latitude": 40.73620659721944,
+    "longitude": -73.99155837781244,
+    "date_time": "2026-03-22T20:03:07.418Z"
+  },
+  {
+    "id": "FIR-1057",
+    "crime_type": "Theft",
+    "latitude": 40.70961237366065,
+    "longitude": -74.04893066561158,
+    "date_time": "2026-03-30T00:48:07.418Z"
+  },
+  {
+    "id": "FIR-1058",
+    "crime_type": "Vandalism",
+    "latitude": 40.72915262444423,
+    "longitude": -74.00938869668178,
+    "date_time": "2026-03-13T09:47:07.418Z"
+  },
+  {
+    "id": "FIR-1059",
+    "crime_type": "Theft",
+    "latitude": 40.760190290822884,
+    "longitude": -73.95961366693513,
+    "date_time": "2026-03-16T02:37:07.418Z"
+  },
+  {
+    "id": "FIR-1060",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.711237725071626,
+    "longitude": -74.02477112615284,
+    "date_time": "2026-04-02T00:33:07.418Z"
+  },
+  {
+    "id": "FIR-1061",
+    "crime_type": "Assault",
+    "latitude": 40.73216308345506,
+    "longitude": -73.99472390781888,
+    "date_time": "2026-03-31T15:12:07.418Z"
+  },
+  {
+    "id": "FIR-1062",
+    "crime_type": "Vandalism",
+    "latitude": 40.69161433394801,
+    "longitude": -74.02017779294366,
+    "date_time": "2026-03-24T05:05:07.418Z"
+  },
+  {
+    "id": "FIR-1063",
+    "crime_type": "Assault",
+    "latitude": 40.695854122355115,
+    "longitude": -74.01554985621934,
+    "date_time": "2026-03-21T17:16:07.418Z"
+  },
+  {
+    "id": "FIR-1064",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.694492695934436,
+    "longitude": -74.01483688329188,
+    "date_time": "2026-03-15T14:20:07.418Z"
+  },
+  {
+    "id": "FIR-1065",
+    "crime_type": "Robbery",
+    "latitude": 40.72400520428288,
+    "longitude": -73.9789024203703,
+    "date_time": "2026-03-24T04:31:07.418Z"
+  },
+  {
+    "id": "FIR-1066",
+    "crime_type": "Theft",
+    "latitude": 40.67437241963444,
+    "longitude": -73.97200711727966,
+    "date_time": "2026-03-16T06:11:07.418Z"
+  },
+  {
+    "id": "FIR-1067",
+    "crime_type": "Cybercrime",
+    "latitude": 40.736066961242344,
+    "longitude": -73.99365024907952,
+    "date_time": "2026-03-24T23:33:07.418Z"
+  },
+  {
+    "id": "FIR-1068",
+    "crime_type": "Cybercrime",
+    "latitude": 40.72387689919393,
+    "longitude": -73.98034207272264,
+    "date_time": "2026-03-20T21:36:07.418Z"
+  },
+  {
+    "id": "FIR-1069",
+    "crime_type": "Theft",
+    "latitude": 40.70052574006815,
+    "longitude": -74.01659100547239,
+    "date_time": "2026-04-01T10:02:07.418Z"
+  },
+  {
+    "id": "FIR-1070",
+    "crime_type": "Vandalism",
+    "latitude": 40.71517298728725,
+    "longitude": -74.02777389472966,
+    "date_time": "2026-03-08T17:51:07.418Z"
+  },
+  {
+    "id": "FIR-1071",
+    "crime_type": "Cybercrime",
+    "latitude": 40.686949619270145,
+    "longitude": -74.01011783694977,
+    "date_time": "2026-03-29T23:05:07.418Z"
+  },
+  {
+    "id": "FIR-1072",
+    "crime_type": "Vandalism",
+    "latitude": 40.723583480883825,
+    "longitude": -73.98144004872097,
+    "date_time": "2026-03-17T01:04:07.418Z"
+  },
+  {
+    "id": "FIR-1073",
+    "crime_type": "Vandalism",
+    "latitude": 40.70263684077484,
+    "longitude": -74.02566430647502,
+    "date_time": "2026-04-02T18:36:07.418Z"
+  },
+  {
+    "id": "FIR-1074",
+    "crime_type": "Robbery",
+    "latitude": 40.67529420044043,
+    "longitude": -73.98969926069547,
+    "date_time": "2026-03-06T22:31:07.418Z"
+  },
+  {
+    "id": "FIR-1075",
+    "crime_type": "Burglary",
+    "latitude": 40.67087146382262,
+    "longitude": -73.98293791309464,
+    "date_time": "2026-03-06T22:29:07.418Z"
+  },
+  {
+    "id": "FIR-1076",
+    "crime_type": "Theft",
+    "latitude": 40.74636087711145,
+    "longitude": -74.01830661969882,
+    "date_time": "2026-03-11T06:31:07.418Z"
+  },
+  {
+    "id": "FIR-1077",
+    "crime_type": "Burglary",
+    "latitude": 40.67292519233234,
+    "longitude": -73.98789565804,
+    "date_time": "2026-03-12T08:42:07.418Z"
+  },
+  {
+    "id": "FIR-1078",
+    "crime_type": "Robbery",
+    "latitude": 40.752165261656415,
+    "longitude": -73.96715265738867,
+    "date_time": "2026-03-25T03:15:07.418Z"
+  },
+  {
+    "id": "FIR-1079",
+    "crime_type": "Theft",
+    "latitude": 40.70272810749029,
+    "longitude": -74.02224794668051,
+    "date_time": "2026-03-28T03:30:07.418Z"
+  },
+  {
+    "id": "FIR-1080",
+    "crime_type": "Vandalism",
+    "latitude": 40.75095068363555,
+    "longitude": -73.98126888361338,
+    "date_time": "2026-03-24T15:07:07.418Z"
+  },
+  {
+    "id": "FIR-1081",
+    "crime_type": "Theft",
+    "latitude": 40.75398676784069,
+    "longitude": -73.96915851729734,
+    "date_time": "2026-03-17T02:50:07.418Z"
+  },
+  {
+    "id": "FIR-1082",
+    "crime_type": "Cybercrime",
+    "latitude": 40.73646429347954,
+    "longitude": -73.98174498959037,
+    "date_time": "2026-03-15T01:27:07.418Z"
+  },
+  {
+    "id": "FIR-1083",
+    "crime_type": "Cybercrime",
+    "latitude": 40.740126043986685,
+    "longitude": -73.99091705230853,
+    "date_time": "2026-03-26T09:18:07.418Z"
+  },
+  {
+    "id": "FIR-1084",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.729352046132284,
+    "longitude": -73.98644344565194,
+    "date_time": "2026-03-26T05:28:07.418Z"
+  },
+  {
+    "id": "FIR-1085",
+    "crime_type": "Robbery",
+    "latitude": 40.72943342558787,
+    "longitude": -73.99815358997498,
+    "date_time": "2026-03-16T22:20:07.418Z"
+  },
+  {
+    "id": "FIR-1086",
+    "crime_type": "Cybercrime",
+    "latitude": 40.74073110180348,
+    "longitude": -73.99311997475903,
+    "date_time": "2026-03-07T10:53:07.418Z"
+  },
+  {
+    "id": "FIR-1087",
+    "crime_type": "Vandalism",
+    "latitude": 40.69146657655233,
+    "longitude": -74.02710237411442,
+    "date_time": "2026-03-28T06:12:07.418Z"
+  },
+  {
+    "id": "FIR-1088",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.72449317390533,
+    "longitude": -73.97791815770647,
+    "date_time": "2026-03-25T09:46:07.418Z"
+  },
+  {
+    "id": "FIR-1089",
+    "crime_type": "Burglary",
+    "latitude": 40.73801575483632,
+    "longitude": -73.98014266434454,
+    "date_time": "2026-03-12T00:57:07.418Z"
+  },
+  {
+    "id": "FIR-1090",
+    "crime_type": "Cybercrime",
+    "latitude": 40.66443790908351,
+    "longitude": -74.02147813140814,
+    "date_time": "2026-03-22T07:33:07.418Z"
+  },
+  {
+    "id": "FIR-1091",
+    "crime_type": "Robbery",
+    "latitude": 40.73234290827677,
+    "longitude": -73.99013055512343,
+    "date_time": "2026-03-22T19:54:07.418Z"
+  },
+  {
+    "id": "FIR-1092",
+    "crime_type": "Theft",
+    "latitude": 40.72647386962141,
+    "longitude": -73.98288817626505,
+    "date_time": "2026-04-05T08:52:07.418Z"
+  },
+  {
+    "id": "FIR-1093",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.69088308238186,
+    "longitude": -74.02786415545786,
+    "date_time": "2026-03-14T22:52:07.418Z"
+  },
+  {
+    "id": "FIR-1094",
+    "crime_type": "Burglary",
+    "latitude": 40.71969559696301,
+    "longitude": -74.04204519416724,
+    "date_time": "2026-03-31T21:42:07.418Z"
+  },
+  {
+    "id": "FIR-1095",
+    "crime_type": "Robbery",
+    "latitude": 40.753320772630715,
+    "longitude": -73.95894716636833,
+    "date_time": "2026-03-18T10:06:07.418Z"
+  },
+  {
+    "id": "FIR-1096",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.719338033068944,
+    "longitude": -74.05010701911347,
+    "date_time": "2026-03-25T15:05:07.418Z"
+  },
+  {
+    "id": "FIR-1097",
+    "crime_type": "Vandalism",
+    "latitude": 40.727521656917446,
+    "longitude": -73.98138315302245,
+    "date_time": "2026-03-16T01:17:07.418Z"
+  },
+  {
+    "id": "FIR-1098",
+    "crime_type": "Cybercrime",
+    "latitude": 40.75711758800318,
+    "longitude": -73.95644030474146,
+    "date_time": "2026-03-23T23:18:07.418Z"
+  },
+  {
+    "id": "FIR-1099",
+    "crime_type": "Assault",
+    "latitude": 40.71415765832349,
+    "longitude": -74.01513012919727,
+    "date_time": "2026-03-31T16:35:07.418Z"
+  },
+  {
+    "id": "FIR-1100",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.75307123513806,
+    "longitude": -74.01230360605888,
+    "date_time": "2026-03-30T12:48:07.418Z"
+  },
+  {
+    "id": "FIR-1101",
+    "crime_type": "Assault",
+    "latitude": 40.732613926231984,
+    "longitude": -74.01517064713049,
+    "date_time": "2026-03-10T01:25:07.418Z"
+  },
+  {
+    "id": "FIR-1102",
+    "crime_type": "Robbery",
+    "latitude": 40.67310581592381,
+    "longitude": -74.00731884935108,
+    "date_time": "2026-04-04T21:19:07.418Z"
+  },
+  {
+    "id": "FIR-1103",
+    "crime_type": "Cybercrime",
+    "latitude": 40.69195624731146,
+    "longitude": -74.0231142185095,
+    "date_time": "2026-04-02T09:10:07.418Z"
+  },
+  {
+    "id": "FIR-1104",
+    "crime_type": "Assault",
+    "latitude": 40.75275813627934,
+    "longitude": -74.00000715571693,
+    "date_time": "2026-03-31T05:26:07.418Z"
+  },
+  {
+    "id": "FIR-1105",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.73688409161768,
+    "longitude": -73.99239174521007,
+    "date_time": "2026-03-25T02:32:07.418Z"
+  },
+  {
+    "id": "FIR-1106",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.69027703338949,
+    "longitude": -74.04199625885191,
+    "date_time": "2026-03-28T14:45:07.418Z"
+  },
+  {
+    "id": "FIR-1107",
+    "crime_type": "Robbery",
+    "latitude": 40.69958498120791,
+    "longitude": -74.01698247055606,
+    "date_time": "2026-03-31T10:46:07.418Z"
+  },
+  {
+    "id": "FIR-1108",
+    "crime_type": "Cybercrime",
+    "latitude": 40.752627725741796,
+    "longitude": -74.01693487470854,
+    "date_time": "2026-03-21T21:20:07.418Z"
+  },
+  {
+    "id": "FIR-1109",
+    "crime_type": "Assault",
+    "latitude": 40.72698611406013,
+    "longitude": -73.98295036190966,
+    "date_time": "2026-03-31T05:09:07.418Z"
+  },
+  {
+    "id": "FIR-1110",
+    "crime_type": "Assault",
+    "latitude": 40.71406294036703,
+    "longitude": -73.95998553484444,
+    "date_time": "2026-03-19T10:55:07.418Z"
+  },
+  {
+    "id": "FIR-1111",
+    "crime_type": "Vandalism",
+    "latitude": 40.68382327813773,
+    "longitude": -74.03276144176638,
+    "date_time": "2026-03-24T06:10:07.418Z"
+  },
+  {
+    "id": "FIR-1112",
+    "crime_type": "Robbery",
+    "latitude": 40.7554878809157,
+    "longitude": -74.01621169031243,
+    "date_time": "2026-03-09T19:55:07.418Z"
+  },
+  {
+    "id": "FIR-1113",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.7338745832523,
+    "longitude": -73.99411770678763,
+    "date_time": "2026-03-28T05:57:07.418Z"
+  },
+  {
+    "id": "FIR-1114",
+    "crime_type": "Vandalism",
+    "latitude": 40.676980567297115,
+    "longitude": -73.98012138552038,
+    "date_time": "2026-03-10T16:43:07.418Z"
+  },
+  {
+    "id": "FIR-1115",
+    "crime_type": "Theft",
+    "latitude": 40.73056786752883,
+    "longitude": -74.0497229031417,
+    "date_time": "2026-03-19T22:23:07.418Z"
+  },
+  {
+    "id": "FIR-1116",
+    "crime_type": "Cybercrime",
+    "latitude": 40.702893349200224,
+    "longitude": -73.97461385349942,
+    "date_time": "2026-03-09T23:51:07.418Z"
+  },
+  {
+    "id": "FIR-1117",
+    "crime_type": "Cybercrime",
+    "latitude": 40.72751796106878,
+    "longitude": -73.98092914777109,
+    "date_time": "2026-03-10T18:29:07.418Z"
+  },
+  {
+    "id": "FIR-1118",
+    "crime_type": "Assault",
+    "latitude": 40.73373560954472,
+    "longitude": -73.98005194065885,
+    "date_time": "2026-03-31T04:13:07.418Z"
+  },
+  {
+    "id": "FIR-1119",
+    "crime_type": "Assault",
+    "latitude": 40.7043790606368,
+    "longitude": -74.02266134644894,
+    "date_time": "2026-04-04T15:43:07.418Z"
+  },
+  {
+    "id": "FIR-1120",
+    "crime_type": "Theft",
+    "latitude": 40.66817582559497,
+    "longitude": -74.04518386203732,
+    "date_time": "2026-03-13T01:38:07.418Z"
+  },
+  {
+    "id": "FIR-1121",
+    "crime_type": "Theft",
+    "latitude": 40.727626833615616,
+    "longitude": -74.01878876844144,
+    "date_time": "2026-03-21T17:14:07.418Z"
+  },
+  {
+    "id": "FIR-1122",
+    "crime_type": "Cybercrime",
+    "latitude": 40.72801112779166,
+    "longitude": -73.98782104282475,
+    "date_time": "2026-04-02T00:55:07.418Z"
+  },
+  {
+    "id": "FIR-1123",
+    "crime_type": "Assault",
+    "latitude": 40.699036323414695,
+    "longitude": -74.01382181447937,
+    "date_time": "2026-03-18T10:48:07.418Z"
+  },
+  {
+    "id": "FIR-1124",
+    "crime_type": "Vandalism",
+    "latitude": 40.72563616313089,
+    "longitude": -73.98098015681964,
+    "date_time": "2026-04-04T01:49:07.418Z"
+  },
+  {
+    "id": "FIR-1125",
+    "crime_type": "Theft",
+    "latitude": 40.75660559148896,
+    "longitude": -73.97721552515806,
+    "date_time": "2026-03-29T23:56:07.418Z"
+  },
+  {
+    "id": "FIR-1126",
+    "crime_type": "Robbery",
+    "latitude": 40.723817246311604,
+    "longitude": -73.98942111256127,
+    "date_time": "2026-03-07T13:20:07.418Z"
+  },
+  {
+    "id": "FIR-1127",
+    "crime_type": "Robbery",
+    "latitude": 40.73973768965565,
+    "longitude": -73.98849450007133,
+    "date_time": "2026-03-10T23:53:07.418Z"
+  },
+  {
+    "id": "FIR-1128",
+    "crime_type": "Robbery",
+    "latitude": 40.697333795983596,
+    "longitude": -74.02087324245336,
+    "date_time": "2026-03-22T08:56:07.418Z"
+  },
+  {
+    "id": "FIR-1129",
+    "crime_type": "Vandalism",
+    "latitude": 40.740509228652904,
+    "longitude": -73.98716181011265,
+    "date_time": "2026-03-09T14:35:07.418Z"
+  },
+  {
+    "id": "FIR-1130",
+    "crime_type": "Vandalism",
+    "latitude": 40.73724312679756,
+    "longitude": -73.99517108937667,
+    "date_time": "2026-03-30T16:39:07.418Z"
+  },
+  {
+    "id": "FIR-1131",
+    "crime_type": "Theft",
+    "latitude": 40.67357630596502,
+    "longitude": -74.03690607566499,
+    "date_time": "2026-03-27T11:24:07.418Z"
+  },
+  {
+    "id": "FIR-1132",
+    "crime_type": "Assault",
+    "latitude": 40.73265026276287,
+    "longitude": -73.99571286383,
+    "date_time": "2026-04-05T17:13:07.418Z"
+  },
+  {
+    "id": "FIR-1133",
+    "crime_type": "Assault",
+    "latitude": 40.74277473885509,
+    "longitude": -73.9888125432629,
+    "date_time": "2026-03-06T22:31:07.418Z"
+  },
+  {
+    "id": "FIR-1134",
+    "crime_type": "Vandalism",
+    "latitude": 40.699023376083666,
+    "longitude": -74.04550876361087,
+    "date_time": "2026-03-28T04:58:07.418Z"
+  },
+  {
+    "id": "FIR-1135",
+    "crime_type": "Theft",
+    "latitude": 40.68078421478156,
+    "longitude": -73.98183581849575,
+    "date_time": "2026-03-29T14:41:07.418Z"
+  },
+  {
+    "id": "FIR-1136",
+    "crime_type": "Burglary",
+    "latitude": 40.675382480997335,
+    "longitude": -73.96758665386123,
+    "date_time": "2026-03-19T09:04:07.418Z"
+  },
+  {
+    "id": "FIR-1137",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.74378160899746,
+    "longitude": -73.99188904203014,
+    "date_time": "2026-03-15T05:50:07.418Z"
+  },
+  {
+    "id": "FIR-1138",
+    "crime_type": "Robbery",
+    "latitude": 40.70368073000605,
+    "longitude": -74.01713895075663,
+    "date_time": "2026-03-24T11:31:07.418Z"
+  },
+  {
+    "id": "FIR-1139",
+    "crime_type": "Burglary",
+    "latitude": 40.76136666226869,
+    "longitude": -73.97691564006747,
+    "date_time": "2026-03-24T04:33:07.418Z"
+  },
+  {
+    "id": "FIR-1140",
+    "crime_type": "Theft",
+    "latitude": 40.72740224177834,
+    "longitude": -73.98986819512268,
+    "date_time": "2026-03-27T08:23:07.418Z"
+  },
+  {
+    "id": "FIR-1141",
+    "crime_type": "Assault",
+    "latitude": 40.69341858754314,
+    "longitude": -74.02829471227201,
+    "date_time": "2026-03-23T11:49:07.418Z"
+  },
+  {
+    "id": "FIR-1142",
+    "crime_type": "Theft",
+    "latitude": 40.697446096375664,
+    "longitude": -74.02949500763368,
+    "date_time": "2026-03-14T03:28:07.418Z"
+  },
+  {
+    "id": "FIR-1143",
+    "crime_type": "Burglary",
+    "latitude": 40.66660657951866,
+    "longitude": -73.9912059783538,
+    "date_time": "2026-03-22T06:12:07.418Z"
+  },
+  {
+    "id": "FIR-1144",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.737105659921085,
+    "longitude": -74.00805927569986,
+    "date_time": "2026-03-13T10:16:07.418Z"
+  },
+  {
+    "id": "FIR-1145",
+    "crime_type": "Theft",
+    "latitude": 40.74732796170594,
+    "longitude": -74.04958708252282,
+    "date_time": "2026-03-28T17:34:07.418Z"
+  },
+  {
+    "id": "FIR-1146",
+    "crime_type": "Assault",
+    "latitude": 40.7016398685646,
+    "longitude": -74.01534099829313,
+    "date_time": "2026-03-14T03:32:07.418Z"
+  },
+  {
+    "id": "FIR-1147",
+    "crime_type": "Cybercrime",
+    "latitude": 40.694489206141895,
+    "longitude": -73.97492865849503,
+    "date_time": "2026-04-01T13:06:07.418Z"
+  },
+  {
+    "id": "FIR-1148",
+    "crime_type": "Theft",
+    "latitude": 40.70447698088368,
+    "longitude": -74.02606920878038,
+    "date_time": "2026-03-11T04:25:07.418Z"
+  },
+  {
+    "id": "FIR-1149",
+    "crime_type": "Assault",
+    "latitude": 40.726685654690904,
+    "longitude": -73.99317965433099,
+    "date_time": "2026-03-17T03:36:07.418Z"
+  },
+  {
+    "id": "FIR-1150",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.72380534424341,
+    "longitude": -73.99013527115585,
+    "date_time": "2026-04-01T21:57:07.419Z"
+  },
+  {
+    "id": "FIR-1151",
+    "crime_type": "Assault",
+    "latitude": 40.72743861240215,
+    "longitude": -73.98886983231058,
+    "date_time": "2026-03-11T15:08:07.419Z"
+  },
+  {
+    "id": "FIR-1152",
+    "crime_type": "Robbery",
+    "latitude": 40.72607245798884,
+    "longitude": -73.98834598850873,
+    "date_time": "2026-03-30T19:23:07.419Z"
+  },
+  {
+    "id": "FIR-1153",
+    "crime_type": "Theft",
+    "latitude": 40.6987560503504,
+    "longitude": -74.02317352990728,
+    "date_time": "2026-03-29T01:53:07.419Z"
+  },
+  {
+    "id": "FIR-1154",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.741498055955255,
+    "longitude": -73.9787013854157,
+    "date_time": "2026-03-26T17:22:07.419Z"
+  },
+  {
+    "id": "FIR-1155",
+    "crime_type": "Cybercrime",
+    "latitude": 40.693686758748655,
+    "longitude": -73.98473077132184,
+    "date_time": "2026-03-08T11:43:07.419Z"
+  },
+  {
+    "id": "FIR-1156",
+    "crime_type": "Burglary",
+    "latitude": 40.73006839563307,
+    "longitude": -73.98071111356847,
+    "date_time": "2026-03-10T16:23:07.419Z"
+  },
+  {
+    "id": "FIR-1157",
+    "crime_type": "Theft",
+    "latitude": 40.69091198989577,
+    "longitude": -73.95964091354848,
+    "date_time": "2026-03-25T11:22:07.419Z"
+  },
+  {
+    "id": "FIR-1158",
+    "crime_type": "Theft",
+    "latitude": 40.727006325362666,
+    "longitude": -73.97725643416742,
+    "date_time": "2026-03-13T15:48:07.419Z"
+  },
+  {
+    "id": "FIR-1159",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.695227536000374,
+    "longitude": -74.01917848904435,
+    "date_time": "2026-03-24T03:52:07.419Z"
+  },
+  {
+    "id": "FIR-1160",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.73336184207003,
+    "longitude": -74.00850465205498,
+    "date_time": "2026-03-21T22:57:07.419Z"
+  },
+  {
+    "id": "FIR-1161",
+    "crime_type": "Vandalism",
+    "latitude": 40.68594373943194,
+    "longitude": -73.96416727992191,
+    "date_time": "2026-04-04T11:38:07.419Z"
+  },
+  {
+    "id": "FIR-1162",
+    "crime_type": "Vandalism",
+    "latitude": 40.68668715809506,
+    "longitude": -74.01797139258728,
+    "date_time": "2026-04-03T22:46:07.419Z"
+  },
+  {
+    "id": "FIR-1163",
+    "crime_type": "Burglary",
+    "latitude": 40.694124363166736,
+    "longitude": -74.04522836192523,
+    "date_time": "2026-03-06T19:03:07.419Z"
+  },
+  {
+    "id": "FIR-1164",
+    "crime_type": "Vandalism",
+    "latitude": 40.753964242383226,
+    "longitude": -74.05064018682833,
+    "date_time": "2026-03-25T05:20:07.419Z"
+  },
+  {
+    "id": "FIR-1165",
+    "crime_type": "Vandalism",
+    "latitude": 40.69753469314746,
+    "longitude": -74.0135315989964,
+    "date_time": "2026-03-27T20:13:07.419Z"
+  },
+  {
+    "id": "FIR-1166",
+    "crime_type": "Vandalism",
+    "latitude": 40.724011736247945,
+    "longitude": -73.98797274365963,
+    "date_time": "2026-03-07T23:01:07.419Z"
+  },
+  {
+    "id": "FIR-1167",
+    "crime_type": "Burglary",
+    "latitude": 40.68498530659584,
+    "longitude": -73.97810750294077,
+    "date_time": "2026-03-30T14:52:07.419Z"
+  },
+  {
+    "id": "FIR-1168",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.73880869665364,
+    "longitude": -73.98852784657906,
+    "date_time": "2026-03-10T11:39:07.419Z"
+  },
+  {
+    "id": "FIR-1169",
+    "crime_type": "Robbery",
+    "latitude": 40.70832877314985,
+    "longitude": -74.00923210585069,
+    "date_time": "2026-03-23T07:45:07.419Z"
+  },
+  {
+    "id": "FIR-1170",
+    "crime_type": "Robbery",
+    "latitude": 40.73734705676005,
+    "longitude": -73.99187284833653,
+    "date_time": "2026-03-24T09:06:07.419Z"
+  },
+  {
+    "id": "FIR-1171",
+    "crime_type": "Theft",
+    "latitude": 40.73408427286493,
+    "longitude": -73.9937505921929,
+    "date_time": "2026-03-13T19:10:07.419Z"
+  },
+  {
+    "id": "FIR-1172",
+    "crime_type": "Robbery",
+    "latitude": 40.752989650835524,
+    "longitude": -74.00534779750964,
+    "date_time": "2026-03-27T11:19:07.419Z"
+  },
+  {
+    "id": "FIR-1173",
+    "crime_type": "Cybercrime",
+    "latitude": 40.725790076042436,
+    "longitude": -73.96062845794764,
+    "date_time": "2026-03-11T23:57:07.419Z"
+  },
+  {
+    "id": "FIR-1174",
+    "crime_type": "Robbery",
+    "latitude": 40.70379370840097,
+    "longitude": -73.97653803030134,
+    "date_time": "2026-03-29T11:48:07.419Z"
+  },
+  {
+    "id": "FIR-1175",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.70105409707826,
+    "longitude": -74.02616525914631,
+    "date_time": "2026-03-29T17:59:07.419Z"
+  },
+  {
+    "id": "FIR-1176",
+    "crime_type": "Vandalism",
+    "latitude": 40.69822504961225,
+    "longitude": -74.02811313491694,
+    "date_time": "2026-03-17T14:39:07.419Z"
+  },
+  {
+    "id": "FIR-1177",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.68852341420299,
+    "longitude": -74.05394367737422,
+    "date_time": "2026-04-03T09:54:07.419Z"
+  },
+  {
+    "id": "FIR-1178",
+    "crime_type": "Theft",
+    "latitude": 40.69926465926273,
+    "longitude": -74.02832183601454,
+    "date_time": "2026-03-17T04:48:07.419Z"
+  },
+  {
+    "id": "FIR-1179",
+    "crime_type": "Vandalism",
+    "latitude": 40.69186930453587,
+    "longitude": -74.01721079903699,
+    "date_time": "2026-04-04T16:11:07.419Z"
+  },
+  {
+    "id": "FIR-1180",
+    "crime_type": "Burglary",
+    "latitude": 40.72685400650523,
+    "longitude": -73.99285496153324,
+    "date_time": "2026-03-21T18:32:07.419Z"
+  },
+  {
+    "id": "FIR-1181",
+    "crime_type": "Cybercrime",
+    "latitude": 40.72469917980369,
+    "longitude": -73.99291609505933,
+    "date_time": "2026-03-21T14:31:07.419Z"
+  },
+  {
+    "id": "FIR-1182",
+    "crime_type": "Assault",
+    "latitude": 40.72431139918138,
+    "longitude": -73.9812135746997,
+    "date_time": "2026-04-03T03:03:07.419Z"
+  },
+  {
+    "id": "FIR-1183",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.69440550704537,
+    "longitude": -74.03913887712898,
+    "date_time": "2026-03-29T21:55:07.419Z"
+  },
+  {
+    "id": "FIR-1184",
+    "crime_type": "Burglary",
+    "latitude": 40.734165962343134,
+    "longitude": -73.97968229658657,
+    "date_time": "2026-03-08T13:54:07.419Z"
+  },
+  {
+    "id": "FIR-1185",
+    "crime_type": "Theft",
+    "latitude": 40.703720081818425,
+    "longitude": -73.96026326427415,
+    "date_time": "2026-03-09T11:18:07.419Z"
+  },
+  {
+    "id": "FIR-1186",
+    "crime_type": "Burglary",
+    "latitude": 40.700650240763345,
+    "longitude": -74.02202724891012,
+    "date_time": "2026-03-08T04:25:07.419Z"
+  },
+  {
+    "id": "FIR-1187",
+    "crime_type": "Robbery",
+    "latitude": 40.75656619065724,
+    "longitude": -74.02072564821668,
+    "date_time": "2026-04-02T10:34:07.419Z"
+  },
+  {
+    "id": "FIR-1188",
+    "crime_type": "Vandalism",
+    "latitude": 40.696983701393,
+    "longitude": -74.025374388937,
+    "date_time": "2026-03-16T01:38:07.419Z"
+  },
+  {
+    "id": "FIR-1189",
+    "crime_type": "Assault",
+    "latitude": 40.725833207846684,
+    "longitude": -73.99673058407913,
+    "date_time": "2026-03-07T00:13:07.419Z"
+  },
+  {
+    "id": "FIR-1190",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.72588153609898,
+    "longitude": -73.98487948650343,
+    "date_time": "2026-04-04T00:01:07.419Z"
+  },
+  {
+    "id": "FIR-1191",
+    "crime_type": "Assault",
+    "latitude": 40.69402537255696,
+    "longitude": -74.02369314297225,
+    "date_time": "2026-03-07T00:19:07.419Z"
+  },
+  {
+    "id": "FIR-1192",
+    "crime_type": "Assault",
+    "latitude": 40.74631513225886,
+    "longitude": -74.00166821148157,
+    "date_time": "2026-03-18T21:02:07.419Z"
+  },
+  {
+    "id": "FIR-1193",
+    "crime_type": "Robbery",
+    "latitude": 40.72016156262296,
+    "longitude": -73.9902005979113,
+    "date_time": "2026-03-22T11:33:07.419Z"
+  },
+  {
+    "id": "FIR-1194",
+    "crime_type": "Burglary",
+    "latitude": 40.724960139074625,
+    "longitude": -73.99129676791446,
+    "date_time": "2026-03-14T20:26:07.419Z"
+  },
+  {
+    "id": "FIR-1195",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.687645113026825,
+    "longitude": -74.04163725282898,
+    "date_time": "2026-03-12T20:56:07.419Z"
+  },
+  {
+    "id": "FIR-1196",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.74665651756141,
+    "longitude": -73.96485605833381,
+    "date_time": "2026-03-19T20:15:07.419Z"
+  },
+  {
+    "id": "FIR-1197",
+    "crime_type": "Burglary",
+    "latitude": 40.74208449910792,
+    "longitude": -73.98131167372455,
+    "date_time": "2026-03-18T23:30:07.419Z"
+  },
+  {
+    "id": "FIR-1198",
+    "crime_type": "Cybercrime",
+    "latitude": 40.691072255704846,
+    "longitude": -74.0149520212042,
+    "date_time": "2026-03-26T19:53:07.419Z"
+  },
+  {
+    "id": "FIR-1199",
+    "crime_type": "Robbery",
+    "latitude": 40.69501107165652,
+    "longitude": -74.02506656067052,
+    "date_time": "2026-03-18T18:12:07.419Z"
+  },
+  {
+    "id": "FIR-1200",
+    "crime_type": "Theft",
+    "latitude": 40.73085276840809,
+    "longitude": -73.98257284428911,
+    "date_time": "2026-03-24T01:56:07.419Z"
+  },
+  {
+    "id": "FIR-1201",
+    "crime_type": "Assault",
+    "latitude": 40.727569321259075,
+    "longitude": -73.97667359998255,
+    "date_time": "2026-03-17T21:14:07.419Z"
+  },
+  {
+    "id": "FIR-1202",
+    "crime_type": "Assault",
+    "latitude": 40.66374458396382,
+    "longitude": -73.99378116156956,
+    "date_time": "2026-03-08T11:32:07.419Z"
+  },
+  {
+    "id": "FIR-1203",
+    "crime_type": "Burglary",
+    "latitude": 40.70458499490313,
+    "longitude": -74.03254180658483,
+    "date_time": "2026-04-01T22:14:07.419Z"
+  },
+  {
+    "id": "FIR-1204",
+    "crime_type": "Cybercrime",
+    "latitude": 40.69081645510425,
+    "longitude": -73.98092007255595,
+    "date_time": "2026-03-26T21:24:07.419Z"
+  },
+  {
+    "id": "FIR-1205",
+    "crime_type": "Burglary",
+    "latitude": 40.733820179664264,
+    "longitude": -73.97932099547464,
+    "date_time": "2026-03-12T07:53:07.419Z"
+  },
+  {
+    "id": "FIR-1206",
+    "crime_type": "Vandalism",
+    "latitude": 40.75452025463093,
+    "longitude": -74.022857035478,
+    "date_time": "2026-04-03T01:44:07.419Z"
+  },
+  {
+    "id": "FIR-1207",
+    "crime_type": "Robbery",
+    "latitude": 40.72655701454231,
+    "longitude": -73.98165185184699,
+    "date_time": "2026-03-07T21:21:07.419Z"
+  },
+  {
+    "id": "FIR-1208",
+    "crime_type": "Robbery",
+    "latitude": 40.73093336577393,
+    "longitude": -73.98234385009802,
+    "date_time": "2026-03-13T12:36:07.419Z"
+  },
+  {
+    "id": "FIR-1209",
+    "crime_type": "Vandalism",
+    "latitude": 40.72744930163355,
+    "longitude": -73.9829964913028,
+    "date_time": "2026-03-31T16:33:07.419Z"
+  },
+  {
+    "id": "FIR-1210",
+    "crime_type": "Assault",
+    "latitude": 40.66333453868674,
+    "longitude": -74.00643635928549,
+    "date_time": "2026-03-26T13:44:07.419Z"
+  },
+  {
+    "id": "FIR-1211",
+    "crime_type": "Robbery",
+    "latitude": 40.72529022796531,
+    "longitude": -73.9851051007428,
+    "date_time": "2026-04-01T02:09:07.419Z"
+  },
+  {
+    "id": "FIR-1212",
+    "crime_type": "Vandalism",
+    "latitude": 40.75460003293062,
+    "longitude": -74.02934887992653,
+    "date_time": "2026-03-10T02:49:07.419Z"
+  },
+  {
+    "id": "FIR-1213",
+    "crime_type": "Cybercrime",
+    "latitude": 40.733354735203406,
+    "longitude": -73.98147702022264,
+    "date_time": "2026-03-15T10:22:07.419Z"
+  },
+  {
+    "id": "FIR-1214",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.70476968419067,
+    "longitude": -74.01162764591942,
+    "date_time": "2026-03-25T00:13:07.419Z"
+  },
+  {
+    "id": "FIR-1215",
+    "crime_type": "Cybercrime",
+    "latitude": 40.74116218104775,
+    "longitude": -73.97433003356716,
+    "date_time": "2026-03-25T22:38:07.419Z"
+  },
+  {
+    "id": "FIR-1216",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.66411085528032,
+    "longitude": -73.97139425066086,
+    "date_time": "2026-03-23T08:53:07.419Z"
+  },
+  {
+    "id": "FIR-1217",
+    "crime_type": "Cybercrime",
+    "latitude": 40.673797646441535,
+    "longitude": -73.95681233418577,
+    "date_time": "2026-04-04T15:28:07.419Z"
+  },
+  {
+    "id": "FIR-1218",
+    "crime_type": "Cybercrime",
+    "latitude": 40.72522207466901,
+    "longitude": -73.98224968957865,
+    "date_time": "2026-03-29T11:22:07.419Z"
+  },
+  {
+    "id": "FIR-1219",
+    "crime_type": "Vandalism",
+    "latitude": 40.68651740035342,
+    "longitude": -74.01435924530657,
+    "date_time": "2026-03-30T14:17:07.419Z"
+  },
+  {
+    "id": "FIR-1220",
+    "crime_type": "Robbery",
+    "latitude": 40.66782928727955,
+    "longitude": -74.04315133674292,
+    "date_time": "2026-03-20T18:24:07.419Z"
+  },
+  {
+    "id": "FIR-1221",
+    "crime_type": "Theft",
+    "latitude": 40.740849751053254,
+    "longitude": -73.98517292125015,
+    "date_time": "2026-03-18T12:56:07.419Z"
+  },
+  {
+    "id": "FIR-1222",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.726691372001255,
+    "longitude": -73.96828732268568,
+    "date_time": "2026-03-15T11:19:07.419Z"
+  },
+  {
+    "id": "FIR-1223",
+    "crime_type": "Robbery",
+    "latitude": 40.689080405202894,
+    "longitude": -74.00917319834505,
+    "date_time": "2026-03-07T05:53:07.419Z"
+  },
+  {
+    "id": "FIR-1224",
+    "crime_type": "Theft",
+    "latitude": 40.73518165089386,
+    "longitude": -73.98144235863121,
+    "date_time": "2026-03-23T15:16:07.419Z"
+  },
+  {
+    "id": "FIR-1225",
+    "crime_type": "Cybercrime",
+    "latitude": 40.74347980647215,
+    "longitude": -73.957052456766,
+    "date_time": "2026-03-19T21:34:07.419Z"
+  },
+  {
+    "id": "FIR-1226",
+    "crime_type": "Theft",
+    "latitude": 40.72486943050681,
+    "longitude": -73.99025324894296,
+    "date_time": "2026-03-08T15:28:07.419Z"
+  },
+  {
+    "id": "FIR-1227",
+    "crime_type": "Assault",
+    "latitude": 40.741118270212965,
+    "longitude": -73.98754047431967,
+    "date_time": "2026-03-20T07:25:07.419Z"
+  },
+  {
+    "id": "FIR-1228",
+    "crime_type": "Theft",
+    "latitude": 40.742487420677506,
+    "longitude": -73.99576596455253,
+    "date_time": "2026-03-07T15:06:07.419Z"
+  },
+  {
+    "id": "FIR-1229",
+    "crime_type": "Assault",
+    "latitude": 40.68611650011224,
+    "longitude": -73.95676275419444,
+    "date_time": "2026-03-27T08:07:07.419Z"
+  },
+  {
+    "id": "FIR-1230",
+    "crime_type": "Assault",
+    "latitude": 40.73909952028382,
+    "longitude": -73.98346620418705,
+    "date_time": "2026-03-10T08:11:07.419Z"
+  },
+  {
+    "id": "FIR-1231",
+    "crime_type": "Vandalism",
+    "latitude": 40.67219471948723,
+    "longitude": -73.9587912457336,
+    "date_time": "2026-03-12T15:39:07.419Z"
+  },
+  {
+    "id": "FIR-1232",
+    "crime_type": "Robbery",
+    "latitude": 40.68688726761195,
+    "longitude": -73.97802493800255,
+    "date_time": "2026-03-16T08:21:07.419Z"
+  },
+  {
+    "id": "FIR-1233",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.726778693676486,
+    "longitude": -73.99385109246116,
+    "date_time": "2026-03-22T22:33:07.419Z"
+  },
+  {
+    "id": "FIR-1234",
+    "crime_type": "Cybercrime",
+    "latitude": 40.69842769460648,
+    "longitude": -74.0229528234308,
+    "date_time": "2026-03-11T07:13:07.419Z"
+  },
+  {
+    "id": "FIR-1235",
+    "crime_type": "Theft",
+    "latitude": 40.733777048410275,
+    "longitude": -73.98957627737916,
+    "date_time": "2026-03-23T19:10:07.419Z"
+  },
+  {
+    "id": "FIR-1236",
+    "crime_type": "Burglary",
+    "latitude": 40.692456891142854,
+    "longitude": -73.97987112262642,
+    "date_time": "2026-03-11T15:47:07.419Z"
+  },
+  {
+    "id": "FIR-1237",
+    "crime_type": "Burglary",
+    "latitude": 40.6657357081479,
+    "longitude": -73.99138120730994,
+    "date_time": "2026-04-01T01:20:07.419Z"
+  },
+  {
+    "id": "FIR-1238",
+    "crime_type": "Robbery",
+    "latitude": 40.70629671781447,
+    "longitude": -73.99185303984872,
+    "date_time": "2026-03-27T00:03:07.419Z"
+  },
+  {
+    "id": "FIR-1239",
+    "crime_type": "Robbery",
+    "latitude": 40.731530442437524,
+    "longitude": -73.98256384925314,
+    "date_time": "2026-03-29T18:24:07.419Z"
+  },
+  {
+    "id": "FIR-1240",
+    "crime_type": "Assault",
+    "latitude": 40.73601742984412,
+    "longitude": -73.99148857216937,
+    "date_time": "2026-03-10T04:34:07.419Z"
+  },
+  {
+    "id": "FIR-1241",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.749345307602134,
+    "longitude": -74.03657451995096,
+    "date_time": "2026-03-13T15:37:07.419Z"
+  },
+  {
+    "id": "FIR-1242",
+    "crime_type": "Vandalism",
+    "latitude": 40.67589120606398,
+    "longitude": -74.02028320539195,
+    "date_time": "2026-03-22T23:33:07.419Z"
+  },
+  {
+    "id": "FIR-1243",
+    "crime_type": "Theft",
+    "latitude": 40.745116129503806,
+    "longitude": -73.98261429995192,
+    "date_time": "2026-03-07T08:40:07.419Z"
+  },
+  {
+    "id": "FIR-1244",
+    "crime_type": "Vandalism",
+    "latitude": 40.71109466297759,
+    "longitude": -73.98330334161601,
+    "date_time": "2026-03-10T12:56:07.419Z"
+  },
+  {
+    "id": "FIR-1245",
+    "crime_type": "Burglary",
+    "latitude": 40.73614432188416,
+    "longitude": -73.99214095618116,
+    "date_time": "2026-03-25T07:11:07.419Z"
+  },
+  {
+    "id": "FIR-1246",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.72338450495059,
+    "longitude": -73.97773165083939,
+    "date_time": "2026-03-13T14:59:07.419Z"
+  },
+  {
+    "id": "FIR-1247",
+    "crime_type": "Assault",
+    "latitude": 40.72621432043991,
+    "longitude": -73.97753598927368,
+    "date_time": "2026-03-27T10:26:07.419Z"
+  },
+  {
+    "id": "FIR-1248",
+    "crime_type": "Assault",
+    "latitude": 40.7546004747798,
+    "longitude": -74.04298046119297,
+    "date_time": "2026-03-20T01:06:07.419Z"
+  },
+  {
+    "id": "FIR-1249",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.703229725515506,
+    "longitude": -73.95875530588458,
+    "date_time": "2026-03-28T13:45:07.419Z"
+  },
+  {
+    "id": "FIR-1250",
+    "crime_type": "Robbery",
+    "latitude": 40.731431350364566,
+    "longitude": -73.99453956718023,
+    "date_time": "2026-04-02T19:47:07.419Z"
+  },
+  {
+    "id": "FIR-1251",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.72933288189031,
+    "longitude": -73.98001370612327,
+    "date_time": "2026-04-02T02:42:07.419Z"
+  },
+  {
+    "id": "FIR-1252",
+    "crime_type": "Assault",
+    "latitude": 40.725639733630814,
+    "longitude": -73.99177633704716,
+    "date_time": "2026-03-16T08:25:07.419Z"
+  },
+  {
+    "id": "FIR-1253",
+    "crime_type": "Vandalism",
+    "latitude": 40.69407881527703,
+    "longitude": -74.02420796828373,
+    "date_time": "2026-03-19T00:10:07.419Z"
+  },
+  {
+    "id": "FIR-1254",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.69293015737502,
+    "longitude": -74.02162925972739,
+    "date_time": "2026-03-16T11:35:07.419Z"
+  },
+  {
+    "id": "FIR-1255",
+    "crime_type": "Vandalism",
+    "latitude": 40.76244930263882,
+    "longitude": -74.05277889884759,
+    "date_time": "2026-03-31T07:04:07.419Z"
+  },
+  {
+    "id": "FIR-1256",
+    "crime_type": "Vandalism",
+    "latitude": 40.73038000903941,
+    "longitude": -73.99501498207192,
+    "date_time": "2026-03-22T13:49:07.419Z"
+  },
+  {
+    "id": "FIR-1257",
+    "crime_type": "Burglary",
+    "latitude": 40.72936452362529,
+    "longitude": -73.98919337682577,
+    "date_time": "2026-04-05T13:31:07.419Z"
+  },
+  {
+    "id": "FIR-1258",
+    "crime_type": "Vandalism",
+    "latitude": 40.69793129607722,
+    "longitude": -74.01820402558424,
+    "date_time": "2026-03-17T20:18:07.419Z"
+  },
+  {
+    "id": "FIR-1259",
+    "crime_type": "Cybercrime",
+    "latitude": 40.74996941083891,
+    "longitude": -74.0192918957697,
+    "date_time": "2026-03-21T12:34:07.419Z"
+  },
+  {
+    "id": "FIR-1260",
+    "crime_type": "Assault",
+    "latitude": 40.6700846719028,
+    "longitude": -74.01569093293091,
+    "date_time": "2026-03-10T05:04:07.419Z"
+  },
+  {
+    "id": "FIR-1261",
+    "crime_type": "Theft",
+    "latitude": 40.72634525323843,
+    "longitude": -73.99586661424453,
+    "date_time": "2026-03-28T16:29:07.419Z"
+  },
+  {
+    "id": "FIR-1262",
+    "crime_type": "Theft",
+    "latitude": 40.73214883889088,
+    "longitude": -73.97928903763092,
+    "date_time": "2026-04-02T18:08:07.419Z"
+  },
+  {
+    "id": "FIR-1263",
+    "crime_type": "Theft",
+    "latitude": 40.69998997075205,
+    "longitude": -74.03984395199573,
+    "date_time": "2026-04-05T04:59:07.419Z"
+  },
+  {
+    "id": "FIR-1264",
+    "crime_type": "Burglary",
+    "latitude": 40.733195481075455,
+    "longitude": -73.98647572943061,
+    "date_time": "2026-03-29T23:29:07.419Z"
+  },
+  {
+    "id": "FIR-1265",
+    "crime_type": "Burglary",
+    "latitude": 40.72729338077734,
+    "longitude": -73.97653397289818,
+    "date_time": "2026-03-13T13:44:07.419Z"
+  },
+  {
+    "id": "FIR-1266",
+    "crime_type": "Burglary",
+    "latitude": 40.70861675354671,
+    "longitude": -73.98992118086348,
+    "date_time": "2026-03-11T13:57:07.419Z"
+  },
+  {
+    "id": "FIR-1267",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.761639759666984,
+    "longitude": -74.01817684278858,
+    "date_time": "2026-03-15T17:26:07.419Z"
+  },
+  {
+    "id": "FIR-1268",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.73256833524656,
+    "longitude": -74.01033735145049,
+    "date_time": "2026-03-09T01:10:07.419Z"
+  },
+  {
+    "id": "FIR-1269",
+    "crime_type": "Theft",
+    "latitude": 40.761385576253154,
+    "longitude": -74.02038987152908,
+    "date_time": "2026-03-26T04:03:07.419Z"
+  },
+  {
+    "id": "FIR-1270",
+    "crime_type": "Assault",
+    "latitude": 40.692293560532164,
+    "longitude": -74.01645499189078,
+    "date_time": "2026-03-17T07:03:07.419Z"
+  },
+  {
+    "id": "FIR-1271",
+    "crime_type": "Assault",
+    "latitude": 40.690528537030524,
+    "longitude": -74.01950200716801,
+    "date_time": "2026-03-23T17:54:07.419Z"
+  },
+  {
+    "id": "FIR-1272",
+    "crime_type": "Assault",
+    "latitude": 40.73504542027613,
+    "longitude": -73.99446130709819,
+    "date_time": "2026-03-12T02:28:07.419Z"
+  },
+  {
+    "id": "FIR-1273",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.680639709127874,
+    "longitude": -74.01507219749082,
+    "date_time": "2026-03-13T16:55:07.419Z"
+  },
+  {
+    "id": "FIR-1274",
+    "crime_type": "Assault",
+    "latitude": 40.69865183425714,
+    "longitude": -74.0283558996698,
+    "date_time": "2026-03-26T15:48:07.419Z"
+  },
+  {
+    "id": "FIR-1275",
+    "crime_type": "Theft",
+    "latitude": 40.7291705714764,
+    "longitude": -73.98250086945302,
+    "date_time": "2026-03-06T21:23:07.419Z"
+  },
+  {
+    "id": "FIR-1276",
+    "crime_type": "Cybercrime",
+    "latitude": 40.74687336203413,
+    "longitude": -74.0499511508515,
+    "date_time": "2026-03-09T21:33:07.419Z"
+  },
+  {
+    "id": "FIR-1277",
+    "crime_type": "Vandalism",
+    "latitude": 40.69978700276245,
+    "longitude": -74.02077576373014,
+    "date_time": "2026-04-04T14:55:07.419Z"
+  },
+  {
+    "id": "FIR-1278",
+    "crime_type": "Burglary",
+    "latitude": 40.72422927534983,
+    "longitude": -73.99052066340896,
+    "date_time": "2026-04-04T10:09:07.419Z"
+  },
+  {
+    "id": "FIR-1279",
+    "crime_type": "Theft",
+    "latitude": 40.75167571097499,
+    "longitude": -73.99711673696623,
+    "date_time": "2026-03-23T20:25:07.419Z"
+  },
+  {
+    "id": "FIR-1280",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.735935294497416,
+    "longitude": -73.99354777920537,
+    "date_time": "2026-04-04T23:15:07.419Z"
+  },
+  {
+    "id": "FIR-1281",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.73515946450099,
+    "longitude": -73.98719164379595,
+    "date_time": "2026-03-17T07:49:07.419Z"
+  },
+  {
+    "id": "FIR-1282",
+    "crime_type": "Vandalism",
+    "latitude": 40.68680631998208,
+    "longitude": -73.99446248546286,
+    "date_time": "2026-03-08T16:19:07.419Z"
+  },
+  {
+    "id": "FIR-1283",
+    "crime_type": "Burglary",
+    "latitude": 40.70330026235714,
+    "longitude": -74.01822750718536,
+    "date_time": "2026-03-29T12:30:07.419Z"
+  },
+  {
+    "id": "FIR-1284",
+    "crime_type": "Cybercrime",
+    "latitude": 40.724702548037186,
+    "longitude": -73.98558282047323,
+    "date_time": "2026-03-17T08:18:07.419Z"
+  },
+  {
+    "id": "FIR-1285",
+    "crime_type": "Robbery",
+    "latitude": 40.694632614355314,
+    "longitude": -74.01859871853169,
+    "date_time": "2026-03-31T04:14:07.419Z"
+  },
+  {
+    "id": "FIR-1286",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.74095630907384,
+    "longitude": -73.97706583581727,
+    "date_time": "2026-04-01T23:46:07.419Z"
+  },
+  {
+    "id": "FIR-1287",
+    "crime_type": "Cybercrime",
+    "latitude": 40.71155945076908,
+    "longitude": -73.97245134398048,
+    "date_time": "2026-04-02T05:20:07.419Z"
+  },
+  {
+    "id": "FIR-1288",
+    "crime_type": "Cybercrime",
+    "latitude": 40.7598599042147,
+    "longitude": -73.96750773289801,
+    "date_time": "2026-03-31T17:24:07.419Z"
+  },
+  {
+    "id": "FIR-1289",
+    "crime_type": "Cybercrime",
+    "latitude": 40.72561627247086,
+    "longitude": -74.03123905699303,
+    "date_time": "2026-03-25T17:19:07.419Z"
+  },
+  {
+    "id": "FIR-1290",
+    "crime_type": "Robbery",
+    "latitude": 40.67945338623927,
+    "longitude": -73.99933190910116,
+    "date_time": "2026-03-24T18:31:07.419Z"
+  },
+  {
+    "id": "FIR-1291",
+    "crime_type": "Theft",
+    "latitude": 40.727535277145556,
+    "longitude": -73.97834681373763,
+    "date_time": "2026-03-11T11:29:07.419Z"
+  },
+  {
+    "id": "FIR-1292",
+    "crime_type": "Robbery",
+    "latitude": 40.71099336470249,
+    "longitude": -74.05089841588742,
+    "date_time": "2026-03-06T19:10:07.419Z"
+  },
+  {
+    "id": "FIR-1293",
+    "crime_type": "Burglary",
+    "latitude": 40.72746587714025,
+    "longitude": -73.98889268773476,
+    "date_time": "2026-04-03T17:36:07.419Z"
+  },
+  {
+    "id": "FIR-1294",
+    "crime_type": "Vandalism",
+    "latitude": 40.69504200211638,
+    "longitude": -74.01552620750496,
+    "date_time": "2026-03-08T10:26:07.419Z"
+  },
+  {
+    "id": "FIR-1295",
+    "crime_type": "Cybercrime",
+    "latitude": 40.72169493518496,
+    "longitude": -73.98775095305174,
+    "date_time": "2026-03-09T06:33:07.419Z"
+  },
+  {
+    "id": "FIR-1296",
+    "crime_type": "Assault",
+    "latitude": 40.740777029347825,
+    "longitude": -73.9868115271119,
+    "date_time": "2026-03-26T13:32:07.419Z"
+  },
+  {
+    "id": "FIR-1297",
+    "crime_type": "Traffic Violation",
+    "latitude": 40.700728251321586,
+    "longitude": -73.96227992983313,
+    "date_time": "2026-03-10T07:34:07.419Z"
+  },
+  {
+    "id": "FIR-1298",
+    "crime_type": "Burglary",
+    "latitude": 40.72722718151871,
+    "longitude": -73.97846706663795,
+    "date_time": "2026-03-15T13:58:07.419Z"
+  },
+  {
+    "id": "FIR-1299",
+    "crime_type": "Cybercrime",
+    "latitude": 40.699332602197714,
+    "longitude": -74.01886796178064,
+    "date_time": "2026-03-26T06:10:07.419Z"
+  }
+]
